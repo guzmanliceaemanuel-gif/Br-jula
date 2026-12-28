@@ -13,7 +13,7 @@ jobs:
           gradle-version: '8.1.1'
       - name: Crear todo el mod
         run: |
-          mkdir -p src/main/java/com/tumod/buscador src/main/resources/META-INF src/main/resources/assets/buscador/lang src/main/resources/assets/buscador/models/item
+          mkdir -p src/main/java/com/tumod/buscador src/main/resources/META-INF src/main/resources/assets/buscadoor/lang src/main/resources/assets/buscador/models/item
           cat > settings.gradle <<'EOF'
           pluginManagement { repositories { gradlePluginPortal(); maven { url = 'https://maven.minecraftforge.net/' } } }
           EOF
